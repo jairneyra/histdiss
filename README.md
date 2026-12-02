@@ -1,5 +1,7 @@
 # histdiss
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24751195.svg)](https://doi.org/10.5281/zenodo.24751195)
+
 **Dissolution rates from 4D X-ray micro-CT without segmentation.**
 
 `histdiss` estimates how fast rock dissolves during reactive flow from a time
@@ -120,8 +122,7 @@ If you use this code, please cite the article (citation metadata in
 > Histogram-based quantification of dissolution rates from time-resolved X-ray
 > microtomography of reactive flow. Submitted to *Computers & Geosciences*.
 
-The software is archived on Zenodo: https://doi.org/10.5281/zenodo.24751194
-(this DOI always resolves to the latest version).
+Software: Neyra, J. R. (2026). histdiss v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24751195
 
 ## License
 
