@@ -120,6 +120,9 @@ If you use this code, please cite the article (citation metadata in
 > Histogram-based quantification of dissolution rates from time-resolved X-ray
 > microtomography of reactive flow. Submitted to *Computers & Geosciences*.
 
+The software is archived on Zenodo: https://doi.org/10.5281/zenodo.24751194
+(this DOI always resolves to the latest version).
+
 ## License
 
 MIT, see [`LICENSE`](LICENSE).
