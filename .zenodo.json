@@ -1,0 +1,14 @@
+{
+  "upload_type": "software",
+  "title": "histdiss: histogram-based quantification of dissolution rates from 4D X-ray microtomography",
+  "description": "Python implementation of two segmentation-free methods (direct grey-level histogram thresholding and voxel-wise subtraction of registered volumes) to estimate dissolution rates from time-resolved X-ray microtomography, with a small example dataset and tutorial.",
+  "creators": [
+    {
+      "name": "Neyra, Jair Rodrigues",
+      "affiliation": "Federal University of Pará (UFPA); Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["X-ray microtomography", "4D imaging", "reactive flow", "dissolution rate", "grey-level histogram"],
+  "language": "eng"
+}

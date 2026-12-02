@@ -1,0 +1,50 @@
+{
+  "description": "Subvolume of seven registered, NLM-filtered synchrotron micro-CT volumes of an Indiana limestone sample (ILDAC1) during HCl injection. The same crop is taken at every time step. It holds a dissolution channel (wormhole), pores, rock and part of the heat-shrink sleeve around the sample.",
+  "files": [
+    "t00.tif",
+    "t10.tif",
+    "t20.tif",
+    "t30.tif",
+    "t40.tif",
+    "t50.tif",
+    "t60.tif"
+  ],
+  "time_min": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "shape_zyx": [
+    10,
+    640,
+    640
+  ],
+  "dtype": "float32",
+  "grey_value_unit": "m^-1 (linear attenuation coefficient, as reconstructed)",
+  "voxel_size_um": 1.272,
+  "crop_in_original_volume": {
+    "note": "Half-open index ranges [start, stop) in the full 2048 x 2048 x 2048 reconstruction, z = slice, y = row, x = column.",
+    "z": [
+      545,
+      555
+    ],
+    "y": [
+      1040,
+      1680
+    ],
+    "x": [
+      336,
+      976
+    ]
+  },
+  "processing_before_crop": [
+    "tomographic reconstruction with Paganin phase retrieval (delta/beta = 5e-4)",
+    "rigid registration of every time step onto t = 0",
+    "non-local means filter (Avizo)"
+  ],
+  "beamline": "MOGNO, Sirius (LNLS)"
+}

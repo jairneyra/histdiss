@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article in preferred-citation."
+title: "histdiss: histogram-based quantification of dissolution rates from 4D X-ray microtomography"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jairneyra/histdiss"
+keywords:
+  - X-ray microtomography
+  - 4D imaging
+  - reactive flow
+  - dissolution rate
+  - grey-level histogram
+authors:
+  - given-names: Jair Rodrigues
+    family-names: Neyra
+    email: jair.neyra@lnls.br
+    affiliation: "Federal University of Pará (UFPA); Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Histogram-based quantification of dissolution rates from time-resolved X-ray microtomography of reactive flow"
+  journal: "Computers & Geosciences"
+  authors:
+    - given-names: Jair Rodrigues
+      family-names: Neyra
+      affiliation: "Federal University of Pará (UFPA); Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+    - given-names: Everton
+      family-names: Lucas-Oliveira
+      affiliation: "Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+    - given-names: Aluizio Jose
+      family-names: Salvador
+      affiliation: "Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+    - given-names: Nathaly Lopes
+      family-names: Archilha
+      affiliation: "Brazilian Synchrotron Light Laboratory (LNLS), CNPEM"
+    - given-names: Pedro Tupã Pandava
+      family-names: Aum
+      affiliation: "Federal University of Pará (UFPA)"
